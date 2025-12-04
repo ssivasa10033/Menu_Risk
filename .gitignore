@@ -1,0 +1,96 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Model artifacts (if large)
+*.pkl
+*.joblib
+*.h5
+*.model
+
+# Data files (if sensitive or large)
+data/*.csv
+data/*.xlsx
+data/*.json
+!data/.gitkeep
+!data/template.csv
+
+# Logs
+*.log
+logs/
+
+# Environment variables
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+errors.txt
+diagnose_*.py
+build_*.py
+*_INSTRUCTIONS.md
+
+# Generated charts - exclude from version control
+static/charts/*.png
+static/charts/*.jpg
+static/charts/*.svg
+
+# Generated HTML reports
+view_visualizations.html
+
+# Project specific
+menu-portfolio-optimizer/
+uploads/*
+!uploads/.gitkeep
+
+# Keep directory structure
+!static/charts/.gitkeep
+!data/.gitkeep
+
